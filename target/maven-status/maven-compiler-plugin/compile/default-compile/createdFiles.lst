@@ -1,0 +1,12 @@
+com\virus\main\WindowsKeyboardBlocker$1.class
+com\virus\main\AccessibilityManager.class
+com\virus\main\AccessibilityManager$TOGGLEKEYS.class
+com\virus\rmi\PlayVideoImpl.class
+com\virus\main\AccessibilityManager$User32Extra.class
+com\virus\main\VideoPlayer.class
+com\virus\main\WindowsKeyboardBlocker.class
+com\virus\main\AccessibilityManager$FILTERKEYS.class
+com\virus\deploy\DeploymentManager.class
+com\virus\rmi\RMIServer2.class
+com\virus\main\AccessibilityManager$STICKYKEYS.class
+rmicommonjars\rmi\common\PlayVideoService.class
